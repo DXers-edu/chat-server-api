@@ -52,7 +52,7 @@ JWT_EXPIRES_IN=7d
 module.exports = {
    apps : [{
         name: 'chat-server-api',
-        script: 'node chat-server-api/src/server.js',
+        script: 'node chat-server-api/dist/main.js',
         watch: 'chat-server-api/',
         env: {
           MONGODB_URI: 'mongodb://데이터베이스프라이빗IP:27017/chat_mvp',
